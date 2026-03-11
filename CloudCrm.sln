@@ -1,0 +1,52 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.AuthServer", "apps/CloudCrm.AuthServer/src/CloudCrm.AuthServer.csproj", "{5A3D01E0-2C93-42C6-9A18-B3D3104C9801}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.Web", "apps/CloudCrm.Web/src/CloudCrm.Web.csproj", "{5C5CEAA5-4930-4B0A-907B-91886757D8EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.AppHost", "aspire/CloudCrm.AppHost/CloudCrm.AppHost.csproj", "{D59D8B11-E01D-489A-B7D8-45EA6F47F587}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ServiceDefaults", "aspire/CloudCrm.ServiceDefaults/CloudCrm.ServiceDefaults.csproj", "{08A3D8CF-9B96-453D-A70D-E28FBC8F57AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.WebGateway", "gateways/CloudCrm.WebGateway/src/CloudCrm.WebGateway.csproj", "{37B6BA02-0B18-4C58-97A6-C278D2C7B839}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.AdministrationService", "services/CloudCrm.AdministrationService/src/CloudCrm.AdministrationService.csproj", "{6D6C80DF-786A-4E40-B2CF-2F5E13A8F68B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.AdministrationService.Tests", "services/CloudCrm.AdministrationService/tests/CloudCrm.AdministrationService.Tests/CloudCrm.AdministrationService.Tests.csproj", "{3022DF59-257D-4F14-A4D5-72C68E4401E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.AdministrationService.AuthTests", "services/CloudCrm.AdministrationService/tests/CloudCrm.AdministrationService.AuthTests/CloudCrm.AdministrationService.AuthTests.csproj", "{E9828B53-0BA6-43DD-A8EB-653246876FF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.IdentityService", "services/CloudCrm.IdentityService/src/CloudCrm.IdentityService.csproj", "{AFDB3F13-E703-40CF-B674-A6FC3C69C57B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.IdentityService.Tests", "services/CloudCrm.IdentityService/tests/CloudCrm.IdentityService.Tests/CloudCrm.IdentityService.Tests.csproj", "{88C0D139-B4B5-4582-9347-C38B6A5FE133}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.IdentityService.AuthTests", "services/CloudCrm.IdentityService/tests/CloudCrm.IdentityService.AuthTests/CloudCrm.IdentityService.AuthTests.csproj", "{4010E011-6D20-4E17-BB9E-83A6208EFEC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.OrderingService", "services/CloudCrm.OrderingService/src/CloudCrm.OrderingService.csproj", "{A3C6036A-B504-4AFD-AB97-43A8488FD9E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.OrderingService.Tests", "services/CloudCrm.OrderingService/tests/CloudCrm.OrderingService.Tests/CloudCrm.OrderingService.Tests.csproj", "{1B27EFC8-8B7D-43A6-92EA-D7524E6A77D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.OrderingService.AuthTests", "services/CloudCrm.OrderingService/tests/CloudCrm.OrderingService.AuthTests/CloudCrm.OrderingService.AuthTests.csproj", "{00D29D89-EB27-47EF-90CE-8908A580FA7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.Domain", "services/CloudCrm.ProductService/src/CloudCrm.ProductService.Domain/CloudCrm.ProductService.Domain.csproj", "{BF0D4885-6B0A-4D46-AC7B-4F0AFB18E5A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.Application", "services/CloudCrm.ProductService/src/CloudCrm.ProductService.Application/CloudCrm.ProductService.Application.csproj", "{E088DF89-F7D0-4A82-959A-B20E910E1188}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.HttpApi", "services/CloudCrm.ProductService/src/CloudCrm.ProductService.HttpApi/CloudCrm.ProductService.HttpApi.csproj", "{5481A0ED-B0AC-4541-B55D-3CB4E579971D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.EntityFrameworkCore", "services/CloudCrm.ProductService/src/CloudCrm.ProductService.EntityFrameworkCore/CloudCrm.ProductService.EntityFrameworkCore.csproj", "{4A12E6A1-FB44-4112-8107-849B5E9180E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.Tests", "services/CloudCrm.ProductService/tests/CloudCrm.ProductService.Tests/CloudCrm.ProductService.Tests.csproj", "{21FB6EF0-50E8-4BFE-BA89-09F55C0A8C72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudCrm.ProductService.AuthTests", "services/CloudCrm.ProductService/tests/CloudCrm.ProductService.AuthTests/CloudCrm.ProductService.AuthTests.csproj", "{18DBD065-D983-40A7-95E2-15AB2E3D9950}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+	EndGlobalSection
+EndGlobal

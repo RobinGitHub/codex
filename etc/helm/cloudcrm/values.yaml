@@ -1,0 +1,6 @@
+image:
+  repository: cloudcrm/webgateway
+  tag: latest
+service:
+  type: ClusterIP
+  port: 80

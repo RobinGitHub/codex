@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.ServiceDiscovery" />
+    <ProjectReference Include="../../shared/CloudCrm.BuildingBlocks/src/CloudCrm.BuildingBlocks.csproj" />
+  </ItemGroup>
+</Project>
