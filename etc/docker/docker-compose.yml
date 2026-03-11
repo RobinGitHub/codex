@@ -1,0 +1,15 @@
+version: '3.9'
+services:
+  gateway:
+    image: cloudcrm/webgateway:latest
+    ports: ["8080:8080"]
+  authserver:
+    image: cloudcrm/authserver:latest
+  administration:
+    image: cloudcrm/administrationservice:latest
+  identity:
+    image: cloudcrm/identityservice:latest
+  ordering:
+    image: cloudcrm/orderingservice:latest
+  product:
+    image: cloudcrm/productservice:latest

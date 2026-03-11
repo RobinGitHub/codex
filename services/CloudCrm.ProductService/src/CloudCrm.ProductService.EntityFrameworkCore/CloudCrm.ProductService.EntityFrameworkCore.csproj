@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../CloudCrm.ProductService.Domain/CloudCrm.ProductService.Domain.csproj" />
+  </ItemGroup>
+</Project>
