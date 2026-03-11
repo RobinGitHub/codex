@@ -42,3 +42,7 @@
 ```
 
 > 说明：当前环境未安装 .NET/ABP CLI，所以未执行该脚本；你在本机执行后可将 ABP 生成的真实模块代码与本仓库结构合并。
+
+## 学习资料导读
+
+- ABP 微服务官方教程学习导读（中文）：`docs/ABP-Microservice-Study-Guide.zh-CN.md`
